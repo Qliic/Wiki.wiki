@@ -55,7 +55,7 @@ Ce guide est une première version du mode d'emploi de la version 2018 du kit Ql
 * Tourner le potentiomètre.
 * La couleur du LED RGB varie et passe du rouge au vert au bleu. 
 
-## Modifier la tonalité du buzzer 
+## Modifier la tonalité du buzzer avec le potentiomètre
 
 * `Brancher le bouton dans la pin #A0.` Le fil bleu du câble Dupont doit être relié au connecteur bleu qui correspond au bus de signal digital. Ce connecteur peut être inversé sans que le circuit ne soit affecté.
 * `Brancher le buzzer piézoélectrique dans la pin #12.` Le fil bleu du câble Dupont doit être relié au connecteur bleu qui correspond au bus de signal digital. Si le connecteur est inversé le buzzer fonctionne quand même.
