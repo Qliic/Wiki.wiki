@@ -22,4 +22,4 @@ Ce guide est une premiere version du mode d'emploi de la version 2018 du kit Qli
 # Activites
 
 ## Allumer le controleur Arduino Nano
-La premier etape consiste a brancher le bloc d'alimentation du kit au  
+La premier etape consiste a brancher le bloc d'alimentation du kit au micro-controleur Arduino Nano. Celui-ci doit etre insere dans le bouclier (shield). La cable d'alimentation rond ne peur se brancher que dans le co
