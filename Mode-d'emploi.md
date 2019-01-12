@@ -65,3 +65,13 @@ Ce guide est une première version du mode d'emploi de la version 2018 du kit Ql
 * `Brancher le potentiomètre dans la pin #A3.` Le fil bleu du câble Dupont doit être relié au connecteur bleu qui correspond au bus de signal analogique. Si le connecteur est inversé cela cause un court-circuit et le microcontrôleur cessera de fonctionner mais cela ne peut pas l’abîmer.
 * Tourner le potentiomètre en appuyant sur le bouton.
 * Le buzzer émet un son dont la tonalité varie. 
+
+## Contrôler le LED13 avec le LiDAR
+
+
+
+## Modifier la tonalité du buzzer avec le potentiomètre
+
+## Modifier la tonalité du buzzer avec le potentiomètre
+
+## Modifier la tonalité du buzzer avec le potentiomètre
