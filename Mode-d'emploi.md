@@ -2,27 +2,30 @@ Ce guide est une première version du mode d'emploi de la version 2018 du kit Ql
 
 # Contenu du kit
 
-### Arduino Nano V3 5 volts
-### Bouclier Nano
+## Microcontrôleur
+* Arduino Nano V3 5 volts
+* Bouclier (shield) Nano 
+* Bloc d'alimentation 6 volts (4xAA)
 
-### Bloc d'alimentation
+## Blocs Qliic de type capteur 
 
-## Blocs Qliic de type capteur
+### Capteurs digitaux
+* Bouton poussoir momentané
+* LiDAR infrarouge - Capteur de distance digital
 
-### Bouton
-### Lidar
-### Potentiometre
-### Sonar HC SR-04
+### Capteurs analogique
+* Potentiomètre 10k omh - Capteur de position analogique
+* Sonar - Capteur ultrasonic HC-SR04 - Capteur de distance analogique
 
-## Blocs Qliic de type actionneur
-### LED de la pin numéro 13 du microcontrôleur
-### LED RGB WS2812
-### Servomoteur 9 grammes
-### Buzzer piézoélectrique
+### Blocs Qliic de type actionneur
+* LED de la pin numéro 13 du microcontrôleur
+* Buzzer piézoélectrique
+* 2 x LED RGB WS2812
+* 2 x Servomoteur 9 grammes
 
-## Blocs Qliic de type interface de communication
-### Module Bluetooth 2.0
-### Écran LCD de 2 lignes et de 16 colonnes avec module I2C
+### Blocs Qliic de type interface de communication
+* Module Bluetooth 2.0
+* Écran LCD de 2 lignes et de 16 colonnes avec module I2C
 
 # Activités
 
